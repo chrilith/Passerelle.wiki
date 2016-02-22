@@ -1,0 +1,29 @@
+You can compile this module using Microsoft [Visual Studio Community 2015](https://www.microsoft.com/en-US/download/details.aspx?id=48146). This version is totally free and full-featured. You'll also need to install the
+[DirectX SDK](https://www.microsoft.com/en-us/download/details.aspx?id=6812) dependency to support older DirectX version 9 and 10 used by Flight Simulator.
+
+## Installing Visual Studio 2015 Community
+
+In order to properly install Visual Studio you should:
+
+- Uninstall any existing Visual C++ Redistributable for Visual Studio 2015
+- Restart the computer
+- Disable your antivirus, whatever it is (even Windows Defender)
+- Launch the installer (the ISO version is recommended)
+
+You'll only need the tools and compiler related to C++ and Git. The installer is supposed to provide the latest VC2015 Redistribuable.
+
+## Installing the DirectX SDK
+
+To prevent error S1023, you must uninstall all versions of the Visual C++ 2010 Redistributable before installing the DirectX SDK.
+
+You can use the following commands to uninstall the SP1:
+
+```
+C:\> MsiExec.exe /passive /X{F0C3E5D1-1ADE-321E-8167-68EF0DE699A5}
+
+C:\> MsiExec.exe /passive /X{1D8E6291-B0D5-35EC-8441-6616F567A0F7}
+```
+
+After installation you can resinstall the latest version of the 2010
+redistributable package for [x86](https://www.microsoft.com/en-US/download/details.aspx?id=8328)
+and/or [x64](https://www.microsoft.com/en-US/download/details.aspx?id=13523).
