@@ -1,1 +1,1 @@
-Prior to FSUIPC 3.997e/4.715a, FSUIPC doesn't unload Lua scripts and script slot may be full executing and re-executing scripts for a single flight.
+Prior to FSUIPC 3.997e and 4.715a, FSUIPC doesn't unload Lua scripts properly. The script slots may become full trying to execute the same Lua scripts multiple times during the flight.
