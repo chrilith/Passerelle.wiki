@@ -27,3 +27,7 @@ C:\> MsiExec.exe /passive /X{1D8E6291-B0D5-35EC-8441-6616F567A0F7}
 After installation you can resinstall the latest version of the 2010
 redistributable package for [x86](https://www.microsoft.com/en-US/download/details.aspx?id=8328)
 and/or [x64](https://www.microsoft.com/en-US/download/details.aspx?id=13523).
+
+## Importing the Saitek SDK Files
+
+Passerelle is using some helpful files from the Saitek SDK. You can easily import these files executing the provided `Utils\ImportSaitek.bat` batch file. You should edit this file to specify the proper location of the driver installation folder changing the `SAITEK` variable. By default it is set to `C:\Program Files\Saitek\DirectOutput\SDK`.
