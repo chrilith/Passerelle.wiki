@@ -30,13 +30,9 @@ and/or [x64](https://www.microsoft.com/en-US/download/details.aspx?id=13523).
 
 ## Installing the Lua libraries
 
-You must install the Win32 and Win64 Lua libraries (the DLL version, not the VC one!). The version to install is the 5.1.4.
+You must install the Win32 and Win64 Lua 5.1.4 libraries (the DLL version, not the VC one!). The content of both archive must be copied respectively in `Libs\Lua\Win32` and `Libs\Lua\Win64`.
 
-The content of both archive must be copied into: Libs\Lua\Win32 and Libs\Lua\Win64.
-
-You can download those 2 libraires from the (LuaBinaries Project)[https://sourceforge.net/projects/luabinaries/] page. Latest files are (lua-5.1.4_Win32_dll12_lib.zip)[https://sourceforge.net/projects/luabinaries/files/5.1.4/Windows%20Libraries/lua-5.1.4_Win32_dll12_lib.zip/download] and (lua-5.1.4_Win64_dll12_lib.zip)[https://sourceforge.net/projects/luabinaries/files/5.1.4/Windows%20Libraries/lua-5.1.4_Win64_dll12_lib.zip/download].
-
-
+You can download those 2 libraires from the [LuaBinaries Project](https://sourceforge.net/projects/luabinaries/) page. Latest files are [`lua-5.1.4_Win32_dll12_lib.zip`](https://sourceforge.net/projects/luabinaries/files/5.1.4/Windows%20Libraries/lua-5.1.4_Win32_dll12_lib.zip/download) and [`lua-5.1.4_Win64_dll12_lib.zip`](https://sourceforge.net/projects/luabinaries/files/5.1.4/Windows%20Libraries/lua-5.1.4_Win64_dll12_lib.zip/download).
 
 ## Importing the Saitek SDK Files
 
