@@ -28,7 +28,7 @@ After installation you can resinstall the latest version of the 2010
 redistributable package for [x86](https://www.microsoft.com/en-US/download/details.aspx?id=8328)
 and/or [x64](https://www.microsoft.com/en-US/download/details.aspx?id=13523).
 
-## Installing the Lua libraries
+## Installing the Lua Libraries
 
 You must install the Win32 and Win64 Lua 5.1.4 libraries (the DLL version, not the VC one!). The content of both archives must be copied respectively in `Libs\Lua\Win32` and `Libs\Lua\Win64`.
 
