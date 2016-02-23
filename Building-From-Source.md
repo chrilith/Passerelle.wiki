@@ -30,7 +30,7 @@ and/or [x64](https://www.microsoft.com/en-US/download/details.aspx?id=13523).
 
 ## Installing the Lua Libraries
 
-You must install the Win32 and Win64 Lua 5.1.4 libraries (the DLL version, not the VC one!). The content of both archives must be copied respectively in `Libs\Lua\Win32` and `Libs\Lua\Win64`.
+You must install the Win32 and Win64 Lua 5.1.4 libraries (the DLL version, not the VC one!). The content of both archives must be copied respectively in `Libs\Lua\Win32` and `Libs\Lua\Win64` at the root of the project (same location as the `.sln` file). The `Libs` folder doesn't exist and must be created.
 
 You can download those 2 libraires from the [LuaBinaries Project](https://sourceforge.net/projects/luabinaries/) page. Latest files are [`lua-5.1.4_Win32_dll12_lib.zip`](https://sourceforge.net/projects/luabinaries/files/5.1.4/Windows%20Libraries/lua-5.1.4_Win32_dll12_lib.zip/download) and [`lua-5.1.4_Win64_dll12_lib.zip`](https://sourceforge.net/projects/luabinaries/files/5.1.4/Windows%20Libraries/lua-5.1.4_Win64_dll12_lib.zip/download).
 
