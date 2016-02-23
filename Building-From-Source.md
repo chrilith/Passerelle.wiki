@@ -30,4 +30,4 @@ and/or [x64](https://www.microsoft.com/en-US/download/details.aspx?id=13523).
 
 ## Importing the Saitek SDK Files
 
-Passerelle is using some helpful files from the Saitek SDK. You can easily import these files executing the provided `Utils\ImportSaitek.bat` batch file. You should edit this file to specify the proper location of the driver installation folder changing the `SAITEK` variable. By default it is set to `C:\Program Files\Saitek\DirectOutput\SDK`.
+Passerelle is using some helpful files from the Saitek SDK installed with the FIP/X52Pro Saitek driver. You can easily import these files executing the provided `Utils\ImportSaitek.bat` batch file. You should edit this file to specify the proper location of the driver installation folder changing the `SAITEK` variable. By default it is set to `C:\Program Files\Saitek\DirectOutput\SDK`.
