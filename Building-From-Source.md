@@ -8,7 +8,7 @@ In order to properly install Visual Studio you should:
 - Uninstall any existing Visual C++ Redistributable for Visual Studio 2015
 - Restart the computer
 - Disable your antivirus, whatever it is (even Windows Defender)
-- Launch the installer (the ISO version is recommended)
+- Launch the installer with administrator rights (the ISO version is recommended)
 
 You'll only need the tools and compiler related to C++ and Git. The installer is supposed to provide the latest VC2015 Redistribuable.
 
