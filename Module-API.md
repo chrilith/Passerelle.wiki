@@ -43,7 +43,7 @@ Retreive the number of available devices of type `model` or all available device
 ```lua
 passerelle.GetVersion(); -- >= v0.5
 ```
-Return the current version as a multiple result set. The table has the following structure.
+Return the current module version as a multiple result set. The table has the following structure.
 
 |Return   |Type   |Description        |
 |---------|-------|-------------------|
