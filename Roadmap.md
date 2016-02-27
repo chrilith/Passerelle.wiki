@@ -1,0 +1,46 @@
+## Future Version
+
+- Add GetDeviceType()
+- Add GetDeviceInstanceID()
+- Add GetSerialNumber()
+- Add window capture functionality
+- Fix random crashs with Flight Simulator
+
+## WIP Version
+
+- Overall code cleanup
+- Module is now called Passerelle
+- Added legacy mode for existing script authors
+- Added constants for buttons and errors
+- Safer code working with strings
+- Better handling of potential race conditions with device info access
+- Fixed potential pollution of the Lua stack if there is no free slots
+
+## Released
+
+#### 20120914 - v0.5.1
+
+- `ADDED` 64-bit version
+
+#### 20110920 - v0.5
+
+- `FIXED` There were a problem in the reference counter calling Release(). The value could be lower than 0
+- `FIXED` Release() didn't work as expected and didn't really take care of the reference counter
+- `FIXED` SetString(...) was missing in previous versions!
+- `FIXED` Some random crashes was occurring running Flight Simulator
+- `CHANGED` Initialize() is now obsolete, kept for compatibility
+- `CHANGED` Release() is now obsolete, kept for compatibility
+- `ADDED` GetVersion() function
+- `ADDED` Support for multiple script execution at a time (supposed to be thread safe)
+
+#### 20110624 - v0.2
+
+- `FIXED` module should be more stable now
+- `FIXED` better handling of device indices when unplugged/replugged
+- `CHANGED` Indices now start at 1 to comply with Lua table functioning
+- `ADDED` RegisterSoftButtonDownCallback(...) function
+- `ADDED` RegisterSoftButtonUpCallback(...) function
+- `ADDED` RegisterDeviceChangeCallback(...) function
+- `ADDED` SetProfile(...) function
+
+#### 20110526 - Initial Release
