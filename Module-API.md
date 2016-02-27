@@ -16,6 +16,7 @@ Add a new page identified by `page` to the `model` located at `index` and activa
 
 Compatibility: `SFIP`, `X52P`
 
+***
 ```lua
 passerelle.RemovePage(model, index, page);
 ```
@@ -40,6 +41,7 @@ Retreive the number of available devices of type `model` or all available device
 |---------|-------|-----------|
 |`model`  |char(4)|model code |
 
+***
 ```lua
 passerelle.GetVersion(); -- >= v0.5
 ```
@@ -53,11 +55,13 @@ Return the current module version as a multiple result set. The table has the fo
 |R4       |integer|build version      |
 |R5       |integer|patch version      |
 
+***
 ```lua
 passerelle.Listen();
 ```
 Convenient function to help testing the API in the Lua Development Environement. It will suspend the script execution so that callbacks can be evaluated easily.
 
+***
 ```lua
 passerelle.RegisterDeviceChangeCallback(callback); -- >= v0.2
 ```
@@ -77,6 +81,7 @@ passerelle.Initialize(); -- obsolete >= v0.5
 Previously, initialize the Saitek API.
 Now does nothing. Kept for compatibility purpose only.
 
+***
 ```lua
 passerelle.Release(); -- obsolete >= v0.5
 ```
