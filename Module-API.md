@@ -1,10 +1,15 @@
 Passerelle adds some functionalities to Lua. here is the full list of the available methods.
 
-## Saitek Related Methods
+## API List
+- [`addPage()`](#API_addPage)
+- [`removePage()`](#API_removePage)
 
+## Saitek Related Methods
+<a name="API_addPage">
 ```lua
 passerelle.AddPage(model, index, page, activate);
 ```
+</a>
 Add a new page identified by `page` to the `model` located at `index` and activate it upon requested.
 
 |Parameter |Type         |Description                         |
@@ -17,9 +22,11 @@ Add a new page identified by `page` to the `model` located at `index` and activa
 Compatibility: `SFIP`, `X52P`
 
 ***
+<a name="API_removePage">
 ```lua
 passerelle.RemovePage(model, index, page);
 ```
+</a>
 Remove a previously added page identified by `page` from the `model` located at `index`.
 
 |Parameter |Type         |Description                         |
