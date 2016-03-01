@@ -12,8 +12,8 @@ We have changed methods name to start with a lower case to comply to the [Lua st
 
 ### Obsolete
 These methods will be remove in future versions of the module.
-- [`initialize()`](#API_initialize)
-- [`release()`](#API_release)
+- [`Initialize()`](#API_Initialize)
+- [`Release()`](#API_Release)
 
 ## Saitek Related Methods
 <a name="API_addPage">
@@ -101,15 +101,19 @@ Add a device change notification callback. Pass "nil" to remove the callback.
 
 ## Obsolete Methods
 
+<a name="API_Initialize">
 ```lua
-passerelle.initialize(); -- obsolete >= v0.5
+passerelle.Initialize(); -- obsolete >= v0.5
 ```
+</a>
 Previously, initialize the Saitek API.
 Now does nothing. Kept for compatibility purpose only.
 
 ***
+<a name="API_Release">
 ```lua
-passerelle.release(); -- obsolete >= v0.5
+passerelle.Release(); -- obsolete >= v0.5
 ```
+</a>
 Previously, free resources allocated for the Saitek API.
 Now does nothing. Kept for compatibility purpose only.
