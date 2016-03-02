@@ -6,6 +6,7 @@
 - Add window capture functionality
 - Fix random crashs with Flight Simulator
 - Add support for Logitech SDK (G19, G13....)
+- More image formats
 
 ## WIP Version
 
