@@ -1,8 +1,8 @@
 ## Future Version
 
-- Add `GetDeviceType()`
-- Add `GetDeviceInstanceID()`
-- Add `GetSerialNumber()`
+- Add `getDeviceType()`
+- Add `getDeviceInstanceID()`
+- Add `getSerialNumber()`
 - Add window capture functionality
 - Fix random crashs with Flight Simulator
 
@@ -15,6 +15,7 @@
 - Safer code working with strings
 - Better handling of potential race conditions with device info access
 - Fixed potential pollution of the Lua stack if there is no free slots
+- Comply to Lua style guide for method names
 
 ## Released
 
