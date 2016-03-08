@@ -16,7 +16,6 @@
 - Added constants for buttons and errors
 - Safer code working with strings
 - Better handling of potential race conditions with device info access
-- Fixed potential pollution of the Lua stack if there is no free slots
 - Comply to (my) Lua style guide for method names
 - Fixed potential crash calling an unset callback function
 - Fixed initialization of multiple scripts in a same context
