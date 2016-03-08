@@ -19,6 +19,7 @@
 - Fixed potential pollution of the Lua stack if there is no free slots
 - Comply to (my) Lua style guide for method names
 - Fixed potential crash calling an unset callback function
+- Fixed initialization of multiple scripts in a same context
 
 ## Released
 
