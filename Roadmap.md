@@ -20,6 +20,7 @@
 - Comply to (my) Lua style guide for method names
 - Fixed potential crash calling an unset callback function
 - Fixed initialization of multiple scripts in a same context
+- Prevented partial initialization when no script slot is available
 
 ## Released
 
