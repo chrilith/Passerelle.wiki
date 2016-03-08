@@ -17,7 +17,8 @@
 - Safer code working with strings
 - Better handling of potential race conditions with device info access
 - Fixed potential pollution of the Lua stack if there is no free slots
-- Comply to Lua style guide for method names
+- Comply to (my) Lua style guide for method names
+- Fixed potential crash calling an unset callback function
 
 ## Released
 
