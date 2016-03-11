@@ -8,6 +8,14 @@ We have changed methods name to start with a lower case to comply to the [Lua st
 - [`getVersion()`](#API_getVersion)
 - [`listen()`](#API_listen)
 - [`registerDeviceChangeCallback()`](#API_registerDeviceChangeCallback)
+- [`registerPageCallback()`](#API_registerPageCallback)
+- [`registerSoftButtonCallback()`](#API_registerSoftButtonCallback)
+- [`registerSoftButtonDownCallback()`](#API_registerSoftButtonDownCallback)
+- [`registerSoftButtonUpCallback()`](#API_registerSoftButtonUpCallback)
+- [`setImage()`](#API_setImage)
+- [`setLed()`](#API_setLed)
+- [`setProfile()`](#API_setProfile)
+- [`setString()`](#API_setString)
 - [`removePage()`](#API_removePage)
 
 ### Obsolete
@@ -21,7 +29,7 @@ These methods will be remove in future versions of the module.
 passerelle.addPage(model, index, page, activate);
 ```
 </a>
-Add a new page identified by `page` to the `model` located at `index` and activate it upon requested.
+Adds a new page identified by `page` to the `model` located at `index` and activate it upon requested.
 
 |Parameter |Type         |Description                         |
 |----------|-------------|------------------------------------|
@@ -33,12 +41,77 @@ Add a new page identified by `page` to the `model` located at `index` and activa
 Compatibility: `SFIP`, `X52P`
 
 ***
+<a name="API_registerPageCallback">
+```lua
+passerelle.registerPageCallback(model, index, callback);
+```
+</a>
+Adds a button state change notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`callback`|function     |name of the callback function in Lua|
+
+Compatibility: `SFIP`, `X52P`
+
+***
+<a name="API_registerSoftButtonCallback">
+```lua
+passerelle.registerSoftButtonCallback(model, index, callback);
+```
+</a>
+Adds a button state change notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`callback`|function     |name of the callback function in Lua|
+
+Compatibility: `SFIP`, `X52P`
+
+***
+<a name="API_registerSoftButtonDownCallback">
+```lua
+passerelle.registerSoftButtonDownCallback(model, index, callback); -- >= v0.2
+```
+</a>
+Adds a button pressed notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`callback`|function     |name of the callback function in Lua|
+
+Compatibility: `SFIP`, `X52P`
+
+***
+<a name="API_registerSoftButtonUpCallback">
+```lua
+passerelle.registerSoftButtonUpCallback(model, index, callback); -- >= v0.2
+```
+</a>
+Adds a button released notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`callback`|function     |name of the callback function in Lua|
+
+Compatibility: `SFIP`, `X52P`
+
+
+***
 <a name="API_removePage">
 ```lua
 passerelle.removePage(model, index, page);
 ```
 </a>
-Remove a previously added page identified by `page` from the `model` located at `index`.
+Removes a previously added page identified by `page` from the `model` located at `index`.
 
 |Parameter |Type         |Description                         |
 |----------|-------------|------------------------------------|
@@ -48,6 +121,95 @@ Remove a previously added page identified by `page` from the `model` located at 
 
 Compatibility: `SFIP`, `X52P`
 
+***
+<a name="API_setImage">
+```lua
+passerelle.setImage(model, index, page, image, data);
+```
+</a>
+Tries to display the `data` on the page identified by `page` on the `model` located at `index`. For now only the GD module is supported. Data is obtained for instance using `im:gd2Str(320, gd.GD2_FMT_RAW)` on a `gd.createTrueColor(320, 240)`.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`page`    |integer      |numerical value to identify the page|
+|`image`   |integer(1)   |index of the image (always 1)       |
+|`data`    |string       |lua string containing the image data|
+
+Compatibility: `SFIP`
+
+***
+<a name="API_setImageFromFile">
+```lua
+passerelle.setImageFromFile(model, index, page, image, path[, stretch]);
+```
+</a>
+Tries to load the image (BMP or JPEG) located at `path` and display it on the page identified by `page` on the `model` located at `index`.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`page`    |integer      |numerical value to identify the page|
+|`image`   |integer(1)   |index of the image (always 1)       |
+|`path`    |string       |path to the image to be loaded      |
+|`stretch` |boolean      |should the image be stretched       |
+
+Compatibility: `SFIP`
+
+***
+<a name="API_setLed">
+```lua
+passerelle.setLed(model, index, page, led, state);
+```
+</a>
+Turns on or off a led at index `led` for the page identified by `page` on the `model` located at `index`.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`page`    |integer      |numerical value to identify the page|
+|`led`     |integer      |index of the led                    |
+|`state`   |boolean      |should the led be turned on         |
+
+Compatibility: `SFIP`, `X52P`
+
+***
+<a name="API_setProfile">
+```lua
+passerelle.setProfile(model, index, path); -- >= v0.2
+```
+</a>
+Loads the profile located at `path` into the device. Pass `nil` to unload the profile.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`path`    |string       |path to the profile to be loaded    |
+
+Compatibility: `X52P`
+
+***
+<a name="API_setString">
+```lua
+passerelle.setString(model, index, page, line, str);
+```
+</a>
+Tries to display the `str` at `line` on the page identified by `page` on the `model` located at `index`. The `X52P` can display up to 16 characters per line. If the text is longer, the line will scroll.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`model`   |char(4)      |model code                          |
+|`index`   |integer(1..n)|index of the device of type `model` |
+|`page`    |integer      |numerical value to identify the page|
+|`line`    |integer(1..3)|index of the string line            |
+|`str`     |string       |text to display                     |
+
+Compatibility: `X52P`
+
 ## Utility Methods
 
 <a name="API_getNumDevices">
@@ -55,7 +217,7 @@ Compatibility: `SFIP`, `X52P`
 passerelle.getNumDevices([model]);
 ```
 </a>
-Retreive the number of available devices of type `model` or all available devices if `model` is not specified.
+Retreives the number of available devices of type `model` or all available devices if `model` is not specified.
 
 |Parameter|Type   |Description|
 |---------|-------|-----------|
@@ -67,7 +229,7 @@ Retreive the number of available devices of type `model` or all available device
 passerelle.getVersion(); -- >= v0.5
 ```
 </a>
-Return the current module version as a multiple result set. The table has the following structure.
+Returns the current module version as a multiple result set. The table has the following structure.
 
 |Return   |Type   |Description        |
 |---------|-------|-------------------|
@@ -83,7 +245,7 @@ Return the current module version as a multiple result set. The table has the fo
 passerelle.listen();
 ```
 </a>
-Convenient function to help testing the API in the Lua Development Environement. It will suspend the script execution so that callbacks can be evaluated easily.
+Convenience function to help testing the API in the Lua Development Environement. It will suspend the script execution so that callbacks can be evaluated easily.
 
 ***
 <a name="API_registerDeviceChangeCallback">
@@ -91,13 +253,11 @@ Convenient function to help testing the API in the Lua Development Environement.
 passerelle.registerDeviceChangeCallback(callback); -- >= v0.2
 ```
 </a>
-Add a device change notification callback. Pass "nil" to remove the callback.
+Adds a device change notification callback. Pass `nil` to remove the callback.
 
 |Parameter   |Type    |Description                         |
 |------------|--------|------------------------------------|
 |`callback`  |function|name of the callback function in Lua|
-
-
 
 ## Obsolete Methods
 
@@ -106,7 +266,7 @@ Add a device change notification callback. Pass "nil" to remove the callback.
 passerelle.Initialize(); -- obsolete >= v0.5
 ```
 </a>
-Previously, initialize the Saitek API.
+Previously, initializes the Saitek API.
 Now does nothing. Kept for compatibility purpose only.
 
 ***
@@ -115,5 +275,5 @@ Now does nothing. Kept for compatibility purpose only.
 passerelle.Release(); -- obsolete >= v0.5
 ```
 </a>
-Previously, free resources allocated for the Saitek API.
+Previously, frees resources allocated for the Saitek API.
 Now does nothing. Kept for compatibility purpose only.
