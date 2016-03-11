@@ -1,4 +1,4 @@
-The module is provided as 32-bit and 64-bit version and can be used in various games and softwares with a specific installation procedure. The module is based on v5.1.4, may notwork with newer version.
+This module is provided as 32-bit and 64-bit versions and can be used in various games and softwares with a specific installation procedure. The module is based on Lua v5.1.4, may not work with newer version.
 
 ## With Lua Interpreter
 
