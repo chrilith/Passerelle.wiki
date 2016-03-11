@@ -12,11 +12,12 @@ We have changed methods name to start with a lower case to comply to the [Lua st
 - [`registerSoftButtonCallback()`](#API_registerSoftButtonCallback)
 - [`registerSoftButtonDownCallback()`](#API_registerSoftButtonDownCallback)
 - [`registerSoftButtonUpCallback()`](#API_registerSoftButtonUpCallback)
+- [`removePage()`](#API_removePage)
 - [`setImage()`](#API_setImage)
+- [`setImageFromFile()`](#API_setImageFromFile)
 - [`setLed()`](#API_setLed)
 - [`setProfile()`](#API_setProfile)
 - [`setString()`](#API_setString)
-- [`removePage()`](#API_removePage)
 
 ### Obsolete
 These methods will be remove in future versions of the module.
