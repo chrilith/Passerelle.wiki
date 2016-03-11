@@ -30,7 +30,7 @@ These methods will be remove in future versions of the module.
 passerelle.addPage(model, index, page, activate);
 ```
 </a>
-Adds a new page identified by `page` to the `model` located at `index` and activate it upon requested.
+Adds a new page identified by `page` to the `model` located at `index` and activates it if requested.
 
 |Parameter |Type         |Description                         |
 |----------|-------------|------------------------------------|
