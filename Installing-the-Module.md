@@ -1,22 +1,36 @@
 This module is provided as 32-bit and 64-bit versions and can be used in various games and softwares with a specific installation procedure. The module is based on Lua v5.1.4, may not work with newer version.
 
-## With Lua Interpreter
+## Requirements
+
+This module requires the 32-bit and/or 64-bit version of the [Microsoft VC2015 Runtime](https://www.microsoft.com/en-US/download/details.aspx?id=48145). This runtime is usually installed along with most recent games but you can always find it on the Microsoft website.
+
+## Using it With Lua Interpreter
 
 If you are using the [Lua for Windows](https://code.google.com/archive/p/luaforwindows/) distribution you can install the DLL in the `clibs` folder on the installation directory.
 
 With other version there may be no specific folder to put it in. Check the documentation of the related engine.
 
-## With Flight Simulator and FSUIPC
+## Using it With Flight Simulator or Prepar3D and FSUIPC
 
-FSUIPC is installed in the `Modules` folder of Flight Simulator. Copy the content of the Passerelle folder int it. If you want to use GD you should also copy the content of the GD folder.
+FSUIPC is required in order to use this module with Flight Simulator 2004/X or Prepar3D. It is installed in the `Modules` folder of Flight Simulator. Copy the content of the Passerelle folder (32-bit version) in it. If you want to use GD you should also copy the content of the GD folder. The directory structure should look like this:
 
-- Create a new Lua script and put it in the 'Modules' folder.
-- Launch FS and open the FSUIPC dialog
+```
+FS Installation Path
+`-- Modules
+    |-- dll
+    |   |-- lua5.1.dll
+    |   `-- ...(all the GD dependencies)
+    |-- lua
+    |   |-- passerelle.dll
+    |   `-- gd.dll
+    |-- FSUIPC.dll
+    |-- ...(some more modules files)
+    `-- test.lua
+```
+If you have installed the Lua environment, you don't need to copy GD or the Lua DLL.
+
+The common procedure is to test the module from Flight Simulator is:
+
+- Create a new Lua script and put it in the `Modules` folder
+- Launch FS and open the FSUIPC dialog from the Add-ons menu
 - Add a new key action to execute your Lua script
-
-If you have installed the Lua environement, you don't need to copy GD or the Lua DLL.
-
-Always check the latest version of FSUIPC to see if some Lua related bugs have been fixed.
-
-You will also require the Microsoft VC2015 Runtime that you can find from the Microsoft website. This runtime is usually installed along with most recent games.
-
