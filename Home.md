@@ -4,7 +4,7 @@
 
 Back in 2011, the motivation was to allow Flight Simulator 2004 users to use the FIP with the simulator using Pete Dowson's [FSUIPC](http://www.schiratti.com/dowson.html) and its Lua scripting capabilities. This module can now be used in a wide range of games and flight simulators integrating a Lua scripting engine.
 
-## A Lua module to control your gaming devices
+## A Lua Module to Control your Gaming Devices
 
 This module is based on Lua 5.1.4 and has been widely tested with:
 
@@ -25,6 +25,8 @@ should work too.
 
 #### Installing the Module
 
+This section will give you a basic information on how to use a Lua script in your favorite games. In any case, always refer to the documentation provided by the script developer.
+
 - [With the Lua Interpreter](Installing-the-Module#with-the-lua-interpreter)
 - [With Flight Simulator](Installing-the-Module#with-flight-simulator)
 - [With Prepar3D](Installing-the-Module#with-prepar3d)
@@ -33,6 +35,8 @@ should work too.
 - [With World of Warcraft](Installing-the-Module#with-world-of-warcraft)
 
 #### Developing a Lua Script
+
+Lua is a very easy language to learn. If you want to create your own module and use it with you game, you'll need to know more about how to use the Passerelle API. The following sections will help you understand what can be achieved.
 
 - [Using the Module](Using-the-Module)
 - [Module API](Module-API)
@@ -46,6 +50,17 @@ should work too.
 - [Buttons Mask](Buttons-Mask)
 - [Leds Identification](Leds-Identification)
 
-#### Forking the Project
+#### Contributing to the Project
 
+As with any Open Source project, you can contribute to this one. Do not hesitate to ask for new functionalities.
+
+- [Cloning the Projet](https://help.github.com/articles/cloning-a-repository/)
 - [Building from Source](Building-From-Source)
+- [Using Pull Requests](https://help.github.com/articles/using-pull-requests/)
+- [Roadmap](Roadmap)
+
+### Help!
+
+- [Reporting an Issue](https://help.github.com/articles/using-pull-requests/)
+- [FAQ](FAQ)
+- [Known Issues](Known-Issues)
