@@ -21,6 +21,17 @@ There are currently some random crashes in FS-based simulators but it will be fi
 Any game implementing a Lua engine like Blizzard's [World of Warcraft](http://eu.battle.net/wow/en/)
 should work too.
 
+## Contents
+
+#### Installing the Module
+
+- [With the Lua Interpreter](Installing-the-Module#with-the-lua-interpreter)
+- [With Flight Simulator](Installing-the-Module#with-flight-simulator)
+- [With Prepar3D](Installing-the-Module#with-prepar3d)
+- [With DCS Simulators](Installing-the-Module#with-dcs-simulators)
+- [With X-Pane](Installing-the-Module#with-x-plane)
+- [With World of Warcraft](Installing-the-Module#with-world-of-warcraft)
+
 ## References
 
 - [Device Codes](Device-Codes)
