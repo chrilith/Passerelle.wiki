@@ -246,7 +246,7 @@ Returns the current module version as a multiple result set. The table has the f
 passerelle.listen();
 ```
 </a>
-Convenience function to help testing the API in the Lua Development Environement. It will suspend the script execution so that callbacks can be evaluated easily.
+Convenience function to help testing the API in the Lua development environment. It will suspend the script execution so that callbacks can be evaluated easily.
 
 ***
 <a name="API_registerDeviceChangeCallback">
