@@ -37,3 +37,5 @@ You can download those 2 libraires from the [LuaBinaries Project](https://source
 ## Importing the Saitek SDK Files
 
 Passerelle is using some helpful files from the Saitek SDK installed with the FIP/X52Pro Saitek driver. You can easily import these files executing the provided `Utils\ImportSaitek.bat` batch file. You should edit this file to specify the proper location of the driver installation folder changing the `SAITEK` variable. By default it is set to `C:\Program Files\Saitek\DirectOutput\SDK`.
+
+← [Back to Contents](../wiki#contributing-to-the-project)
