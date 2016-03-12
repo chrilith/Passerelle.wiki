@@ -1,13 +1,13 @@
 #### How to make the new DLL work with my old Lua code?
 
-TODO: code sample to map method names.
+You must use the legacy version of de DLL. This version will give you access to both new and old method names.
 
 #### The module doesn't seem to work with my Saitek hardware?
 
-TODO: explain driver problem with 32-bit software on 64-bit system
+There is a [known problem](Installing-the-Module#warning) with the latest Saitek drivers and their DirectOuput service. This problem occur only on 64-bit systems when using the 32-bit version of the module. To fix this problem, you must install a driver v7.0.39.0 or lower.
 
 #### How can I fix the "module cannot be find" error loading Passerelle from Lua?
 
-Install the VC2015 Redistribuable package.
+This error may occur if a [dependency is missing](Installing-the-Module#requirements). If this error is linked to the Passerelle module, it is because the VC2015 Redistribuable package is missing on your computer. Simply install both 32-bit and 64-bit versions.
 
 ← [Back to Contents](../wiki#help)
