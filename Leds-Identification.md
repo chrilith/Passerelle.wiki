@@ -11,7 +11,7 @@
 |7    |Page up light (on by default)   |
 |8    |Page down light (on by default) |
 
-## Saitek X52 Pro HOTAS
+## Saitek X52 Pro Flight Stick
 
 |Index|Description                     |
 |-----|--------------------------------|
