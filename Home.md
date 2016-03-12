@@ -56,11 +56,18 @@ As with any Open Source project, you can contribute to this one. Do not hesitate
 
 - [Cloning the Project](https://help.github.com/articles/cloning-a-repository/)
 - [Building from Source](Building-from-Source)
+ - [Installing Visual Studio 2015 Community](Building-from-Source#installing-visual-studio-2015-community)
+ - [Installing the DirectX SDK](Building-from-Source#installing-the-directx-sdk)
+ - [Installing the Lua Libraries](Building-from-Source#installing-the-lua-libraries)
+ - [Importing the Saitek SDK Files](Building-from-Source#importing-the-saitek-sdk-files)
 - [Using Pull Requests](https://help.github.com/articles/using-pull-requests/)
 - [Roadmap](Roadmap)
+ - [Future Version](Roadmap#future-version)
+ - [WIP Version](Roadmap#wip-version)
+ - [Released](Roadmap#released)
 
 ### Help!
 
-- [Reporting an Issue](https://help.github.com/articles/using-pull-requests/)
+- [Reporting an Issue](https://github.com/chrilith/Passerelle/issues)
 - [FAQ](FAQ)
 - [Known Issues](Known-Issues)
