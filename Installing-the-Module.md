@@ -54,3 +54,5 @@ This module hasn't been tested. But there is a module for X-Plane, called [FlyWi
 ## With World of Warcraft
 
 This module hasn't been tested. But there is Lua engine built-in. You can check the related documentation on http://wowwiki.wikia.com/wiki/Lua.
+
+← [Back to Contents](../wiki#installing-the-module)
