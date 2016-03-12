@@ -55,7 +55,7 @@ Lua is a very easy language to learn. If you want to create your own module and 
 As with any Open Source project, you can contribute to this one. Do not hesitate to ask for new functionalities.
 
 - [Cloning the Projet](https://help.github.com/articles/cloning-a-repository/)
-- [Building from Source](Building-From-Source)
+- [Building from Source](Building-from-Source)
 - [Using Pull Requests](https://help.github.com/articles/using-pull-requests/)
 - [Roadmap](Roadmap)
 
