@@ -21,3 +21,5 @@ print(passerelle.getNumDevices());
 ## Compatibility with Previous Version
 
 A legacy version is provided in order to test the latest version of Passerelle.
+
+← [Back to Contents](../wiki#developing-a-lua-script)
