@@ -19,7 +19,7 @@ local value = passerelle.BIT_RIGHTROTARY_CW;
 |10 |`0x00000200`|`BIT_S5BUTTON`       |S5                             |
 |11 |`0x00000400`|`BIT_S6BUTTON`       |S6                             |
 
-## Saitek Flight Stick X52 Pro HOTAS
+## Saitek X52 Pro Flight Stick
 
 |Bit|Value       |Constant             |Description               |
 |---|------------|-----------------------|------------------------|
