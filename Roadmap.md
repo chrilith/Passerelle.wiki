@@ -51,3 +51,5 @@
 - `ADDED` `SetProfile(...)` function
 
 #### 20110526 - Initial Release
+
+← [Back to Contents](../wiki#contributing-to-the-project)
