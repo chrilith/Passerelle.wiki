@@ -278,3 +278,5 @@ passerelle.Release(); -- obsolete >= v0.5
 </a>
 Previously, frees resources allocated for the Saitek API.
 Now does nothing. Kept for compatibility purpose only.
+
+← [Back to Contents](../wiki#developing-a-lua-script)
