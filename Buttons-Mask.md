@@ -28,3 +28,5 @@ local value = passerelle.BIT_RIGHTROTARY_CW;
 |3  |`0x00000004`|`BIT_RIGHTROTARY_CCW`  |Right scroll wheel down |
 
 Left scroll wheel is handled by the page callback.
+
+← [Back to Contents](../wiki#references)
