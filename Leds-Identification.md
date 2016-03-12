@@ -35,3 +35,5 @@
 |17   |Clutch - red component          |
 |18   |Clutch - green component        |
 |19   |Throttle axis illumination      |
+
+← [Back to Contents](../wiki#references)
