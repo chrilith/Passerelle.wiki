@@ -8,6 +8,6 @@ There is a [known problem](Installing-the-Module#warning) with the latest Saitek
 
 #### How can I fix the "module cannot be find" error loading a module from Lua?
 
-This error may occur if a [dependency is missing](Installing-the-Module#requirements). If this error is linked to the Passerelle module, it is because the VC2015 Redistribuable package is missing on your computer. Simply install both 32-bit and 64-bit versions.
+This error may occur if a [dependency is missing](Installing-the-Module#requirements). If this error is linked to the Passerelle module, it is because the VC2015 Redistribuable package is missing on your computer. Simply install both 32-bit and 64-bit versions of the package.
 
 ← [Back to Contents](../wiki#help)
