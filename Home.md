@@ -32,8 +32,20 @@ should work too.
 - [With X-Pane](Installing-the-Module#with-x-plane)
 - [With World of Warcraft](Installing-the-Module#with-world-of-warcraft)
 
-## References
+#### Developing a Lua Script
+
+- [Using the Module](Using-the-Module)
+- [Module API](Module-API)
+ - [Saitek Related Methods](Module-API#saitek-related-methods)
+ - [Utility Methods](Module-API#utility-methods)
+ - [Obsolete Methods](Module-API#obsolete-methods)
+
+##### References
 
 - [Device Codes](Device-Codes)
-- [Leds Identification](Leds-Identification)
 - [Buttons Mask](Buttons-Mask)
+- [Leds Identification](Leds-Identification)
+
+#### Forking the Project
+
+- [Building from Source](Building-From-Source)
