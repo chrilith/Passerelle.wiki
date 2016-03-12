@@ -2,7 +2,8 @@ Passerelle adds some functionalities to Lua. here is the full list of the availa
 
 ## API List
 
-We have changed methods name to start with a lower case to comply to the [Lua style guide](http://lua-users.org/wiki/LuaStyleGuide). If you want to still use the upper case version you should use the legacy version of the module.
+I have changed methods name to start with a lower case to match most Lua libraries. If you still want to use the upper case version you should use the legacy version of the module.
+
 - [`addPage()`](#API_addPage)
 - [`getNumDevices()`](#API_getNumDevices)
 - [`getVersion()`](#API_getVersion)
