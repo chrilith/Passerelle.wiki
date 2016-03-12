@@ -9,3 +9,5 @@ TODO: explain driver problem with 32-bit software on 64-bit system
 #### How can I fix the "module cannot be find" error loading Passerelle from Lua?
 
 Install the VC2015 Redistribuable package.
+
+← [Back to Contents](../wiki#help)
