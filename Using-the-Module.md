@@ -2,7 +2,7 @@ If Passerelle has been installed properly, you should be able to enable its fonc
 
 ```lua
 require("passerelle");
-print(passerelle.GetNumDevices());
+print(passerelle.getNumDevices());
 ```
 
 If you want to put it in another place, use:
@@ -15,7 +15,7 @@ else
 	print("error");
 end
 
-print(passerelle.GetNumDevices());
+print(passerelle.getNumDevices());
 ```
 
 ## Compatibility with Previous Version
