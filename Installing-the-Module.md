@@ -45,7 +45,9 @@ This is basically the same procedure as with Flight Simulator. Just read the rel
 
 ## With DCS Simulators
 
-TODO
+Eagle Dynamics provides a way to interact with their software using the LUA scripting language. Export files are available to get live data from the simulators.
+
+For now, you can refer to the Wiki found here: http://wiki.super-hornet.com/dcs-world-saitek
 
 ## With X-Pane
 
