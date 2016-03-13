@@ -27,7 +27,7 @@ I have changed methods name to start with a lower case to match most Lua librari
 - [`_COPYRIGHT`](#API_getVersion)
 - [Buttons Bit Masks](Buttons-Bit-Masks)
 
-### Obsolete
+### Obsolete Members
 These methods will be remove in future versions of the module.
 - [`Initialize()`](#API_Initialize)
 - [`Release()`](#API_Release)
