@@ -5,7 +5,7 @@ require("passerelle");
 print(passerelle.getNumDevices());
 ```
 
-If you want to put it in another place, use:
+If you want to put it in another location, you should replace the 'require' with the following code:
 
 ```lua
 local lib = package.loadlib("D:\\path\\\to\\passerelle.dll","luaopen_passerelle");
@@ -14,8 +14,6 @@ if (lib) then
 else
 	print("error");
 end
-
-print(passerelle.getNumDevices());
 ```
 
 ## Compatibility with Previous Versions
