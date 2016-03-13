@@ -267,7 +267,7 @@ Convenience function to help testing the API in the Lua development environment.
 ***
 <a name="API_poll">
 ```lua
-passerelle.poll(); -- >= 0.7.0
+passerelle.poll(); -- >= 0.7
 ```
 </a>
 Executes the waiting callbacks in any.
@@ -288,7 +288,7 @@ Adds a device change notification callback. Pass `nil` to remove the callback.
 ***
 <a name="API_setMode">
 ```lua
-passerelle.setMode(mode); -- >= v0.70
+passerelle.setMode(mode); -- >= v0.7
 ```
 </a>
 Sets the callback mode. You can choose between `CBM_DIRECT`, which is the legacy mode, `CBM_EVENT` for event-based polling and `CBM_FSUIPC` to work with FSUIPC (32-bit version only).
@@ -299,7 +299,7 @@ Sets the callback mode. You can choose between `CBM_DIRECT`, which is the legacy
 
 <a name="API_sleep">
 ```lua
-passerelle.sleep(time); -- >= 0.7.0
+passerelle.sleep(time); -- >= 0.7
 ```
 </a>
 Convenience function to pause the execution for `time` milliseconds and reduce CPU usage. Useful when working with event-based callbacks.
