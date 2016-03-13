@@ -248,7 +248,7 @@ Returns the current module version as a multiple result set. The table has the f
 |R4       |integer|build version      |
 |R5       |integer|patch version      |
 
-You can also use the new `_NAME`, `_VERSION` and `_COPYRIGHT` constants, added in v0.5.6, to get version information.
+You can also use the new `_NAME`, `_VERSION` and `_COPYRIGHT` constants, added in v0.5.6, to get more version information.
 
 ***
 <a name="API_listen">
