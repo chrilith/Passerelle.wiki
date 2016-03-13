@@ -300,6 +300,7 @@ Sets the callback mode. You can choose between `CBM_DIRECT`, which is the legacy
 
 Using FSUIPC, the offset address is `0x736D`. When you receive an event for this address you must call the [`poll()`](#API_poll) method to execute all the pending callbacks synchronously. The value has not specific meaning and should be ignored.
 
+***
 <a name="API_sleep">
 ```lua
 passerelle.sleep(time); -- >= 0.7
