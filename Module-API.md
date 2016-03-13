@@ -20,6 +20,13 @@ I have changed methods name to start with a lower case to match most Lua librari
 - [`setProfile()`](#API_setProfile)
 - [`setString()`](#API_setString)
 
+### Constants
+
+- [`_NAME`](#API_getVersion)
+- [`_VERSION`](#API_getVersion)
+- [`_COPYRIGHT`](#API_getVersion)
+- [Buttons Bit Masks](Buttons-Bit-Masks)
+
 ### Obsolete
 These methods will be remove in future versions of the module.
 - [`Initialize()`](#API_Initialize)
@@ -240,6 +247,8 @@ Returns the current module version as a multiple result set. The table has the f
 |R3       |integer|minor version      |
 |R4       |integer|build version      |
 |R5       |integer|patch version      |
+
+You can also use the new `_NAME`, `_VERSION` and `_COPYRIGHT` constants to get version information.
 
 ***
 <a name="API_listen">
