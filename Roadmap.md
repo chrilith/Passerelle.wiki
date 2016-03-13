@@ -16,6 +16,10 @@
 - `ADDED` Event-based callbacks
 - `ADDED` Integration with FSUIPC
 
+#### 20160313 - v0.5.6.1
+
+- `FIXED` Migration script not translating all methods
+
 #### 20160313 - v0.5.6
 
 - `FIXED` Safer code working with strings
