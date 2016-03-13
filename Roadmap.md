@@ -12,6 +12,7 @@
 #### 20160313 - v0.7.0
 
 - `FIXED` Fixed random crashs with Flight Simulator-based simulators
+- `CHANGED` Moved migration script to an external file
 - `ADDED` Event-based callbacks
 - `ADDED` Integration with FSUIPC
 
