@@ -8,6 +8,7 @@ I have changed methods name to start with a lower case to match most Lua librari
 - [`getNumDevices()`](#API_getNumDevices)
 - [`getVersion()`](#API_getVersion)
 - [`listen()`](#API_listen)
+- [`poll()`](#API_poll)
 - [`registerDeviceChangeCallback()`](#API_registerDeviceChangeCallback)
 - [`registerPageCallback()`](#API_registerPageCallback)
 - [`registerSoftButtonCallback()`](#API_registerSoftButtonCallback)
@@ -17,14 +18,19 @@ I have changed methods name to start with a lower case to match most Lua librari
 - [`setImage()`](#API_setImage)
 - [`setImageFromFile()`](#API_setImageFromFile)
 - [`setLed()`](#API_setLed)
+- [`setMode()`](#API_setMode)
 - [`setProfile()`](#API_setProfile)
 - [`setString()`](#API_setString)
+- [`sleep()`](#API_sleep)
 
 ### Constants
 
+#### Version Information
 - [`_NAME`](#API_getVersion)
 - [`_VERSION`](#API_getVersion)
 - [`_COPYRIGHT`](#API_getVersion)
+
+#### Hardware Information
 - [Buttons Bit Masks](Buttons-Bit-Masks)
 
 ### Obsolete Members
@@ -259,6 +265,14 @@ passerelle.listen();
 Convenience function to help testing the API in the Lua development environment. It will suspend the script execution so that callbacks can be evaluated easily.
 
 ***
+<a name="API_poll">
+```lua
+passerelle.poll(); -- >= 0.7.0
+```
+</a>
+Executes the waiting callbacks in any.
+
+***
 <a name="API_registerDeviceChangeCallback">
 ```lua
 passerelle.registerDeviceChangeCallback(callback); -- >= v0.2
@@ -269,6 +283,30 @@ Adds a device change notification callback. Pass `nil` to remove the callback.
 |Parameter   |Type    |Description                         |
 |------------|--------|------------------------------------|
 |`callback`  |function|name of the callback function in Lua|
+
+
+***
+<a name="API_setMode">
+```lua
+passerelle.setMode(mode); -- >= v0.70
+```
+</a>
+Sets the callback mode. You can choose between `CBM_DIRECT`, which is the legacy mode, `CBM_EVENT` for event-based polling and `CBM_FSUIPC` to work with FSUIPC (32-bit version only).
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`mode`    |integer      |model code                          |
+
+<a name="API_sleep">
+```lua
+passerelle.sleep(time); -- >= 0.7.0
+```
+</a>
+Convenience function to pause the execution for `time` milliseconds and reduce CPU usage. Useful when working with event-based callbacks.
+
+|Parameter |Type         |Description                         |
+|----------|-------------|------------------------------------|
+|`time`    |integer      |time to wait in milliseconds        |
 
 ## Obsolete Methods
 
