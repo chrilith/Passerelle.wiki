@@ -9,7 +9,7 @@ This module is based on Lua 5.1.4 and has been widely tested with:
 - Official [Lua](http://www.lua.org) distribution
 - Eagle Dynamics [DCS series](http://www.digitalcombatsimulator.com/en/index.php)
 
-There are currently some random crashes in FS-based simulators but it will be fixed in the next version with a full integration with FSUIPC and will work with:
+With the latest version, it should work well using FSUIPC with:
 
 - Microsoft Flight Simulator 2004
 - Microsoft Flight Simulator X
