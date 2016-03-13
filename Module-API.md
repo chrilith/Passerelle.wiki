@@ -270,7 +270,8 @@ Convenience function to help testing the API in the Lua development environment.
 passerelle.poll(); -- >= 0.7
 ```
 </a>
-Executes the waiting callbacks in any.
+Executes the waiting callbacks if any.
+
 
 ***
 <a name="API_registerDeviceChangeCallback">
@@ -291,11 +292,13 @@ Adds a device change notification callback. Pass `nil` to remove the callback.
 passerelle.setMode(mode); -- >= v0.7
 ```
 </a>
-Sets the callback mode. You can choose between `CBM_DIRECT`, which is the legacy mode, `CBM_EVENT` for event-based polling and `CBM_FSUIPC` to work with FSUIPC (32-bit version only).
+Sets the callback mode. You can choose between `CBM_DIRECT`, which is the legacy and default mode, `CBM_EVENT` for event-based polling and `CBM_FSUIPC` to work with FSUIPC (32-bit version only).
 
 |Parameter |Type         |Description                         |
 |----------|-------------|------------------------------------|
 |`mode`    |integer      |model code                          |
+
+Using FSUIPC, the offset address is `0x736D`. When you receive an event for this address you must call the [`poll()`](#API_poll) method to execute all the pending callbacks synchronously. The value has not specific meaning and should be ignored.
 
 <a name="API_sleep">
 ```lua
