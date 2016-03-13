@@ -18,7 +18,7 @@ end
 print(passerelle.getNumDevices());
 ```
 
-## Compatibility with Previous Version
+## Compatibility with Previous Versions
 
 Prior to v0.7.0, a legacy version was provided in order to test the latest version of Passerelle and the compatibility script code was built-in the C module. Now a compatibility script is included in a separated file and can be used like this:
 
