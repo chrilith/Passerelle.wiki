@@ -45,7 +45,7 @@ Lua is a very easy language to learn. If you want to create your own module and 
 ##### References
 
 - [Device Codes](Device-Codes)
-- [Buttons Mask](Buttons-Mask)
+- [Buttons Bit Masks](Buttons-Bit-Masks)
 - [Leds Identification](Leds-Identification)
 
 #### Contributing to the Project
