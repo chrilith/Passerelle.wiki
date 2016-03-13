@@ -4,26 +4,30 @@
 - Add `getDeviceInstanceID()`
 - Add `getSerialNumber()`
 - Add window capture functionality
-- Fix random crashs with Flight Simulator
 - Add support for Logitech SDK (G19, G13....)
 - More image formats
-- Event-based callback
-- Integration with FSUIPC
-
-## WIP Version
-
-- Overall code cleanup
-- Module is now called Passerelle
-- Added legacy mode for existing script authors
-- Added constants for buttons and errors
-- Safer code working with strings
-- Better handling of potential race conditions with device info access
-- Comply to (my) Lua style guide for method names
-- Fixed potential crash calling an unset callback function
-- Fixed initialization of multiple scripts in a same context
-- Prevented partial initialization when no script slot is available
 
 ## Released
+
+#### 20160313 - v0.7.0
+
+- `FIXED` Fixed random crashs with Flight Simulator-based simulators
+- `ADDED` Event-based callbacks
+- `ADDED` Integration with FSUIPC
+
+#### 20160313 - v0.5.6
+
+- `FIXED` Safer code working with strings
+- `FIXED` Better handling of potential race conditions with device info access
+- `FIXED` Potential crash calling an unset callback function
+- `FIXED` Initialization of multiple scripts in a same context
+- `FIXED` Prevented partial initialization when no script slot is available
+- `CHANGED` Overall code cleanup
+- `CHANGED` Module is now called "Passerelle"
+- `CHANGED` Comply to (my) Lua style guide for method names
+- `ADDED` Legacy mode for existing script authors
+- `ADDED` Constants for buttons and errors
+- `ADDED` _NAME, _VERSION and _COPYRIGHT constants
 
 #### 20120914 - v0.5.1
 
