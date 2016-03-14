@@ -20,7 +20,7 @@ end
 passerelle.registerPageCallback("SFIP", 1, pageChanged);
 ```
 
-### Callback Modes
+#### Callback Modes
 
 |Value|Constant    |Description                                                      |
 |-----|------------|-----------------------------------------------------------------|
