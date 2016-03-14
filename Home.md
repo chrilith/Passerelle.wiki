@@ -41,16 +41,20 @@ This section will give you a basic information on how to use a Lua script in you
 Lua is a very easy language to learn. If you want to create your own module and use it with you game, you'll need to know more about how to use the Passerelle API. The following sections will help you understand what can be achieved.
 
 - [Using the Module](Using-the-Module)
+ - [Compatibility with Previous Versions](Using-the-Module#compatibility-with-previous-versions)
 - [Module API](Module-API)
  - [Saitek Related Methods](Module-API#saitek-related-methods)
  - [Utility Methods](Module-API#utility-methods)
  - [Obsolete Methods](Module-API#obsolete-methods)
+ - [Using Callbacks](Using-Callbacks)
 
 ##### References
 
 - [Device Codes](Device-Codes)
 - [Buttons Bit Masks](Buttons-Bit-Masks)
 - [Leds Identification](Leds-Identification)
+- [Callback Modes](Using-Callbacks#callback-modes)
+- [Callback Signatures](Using-Callbacks#callback-signatures)
 
 #### Contributing to the Project
 
