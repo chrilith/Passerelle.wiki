@@ -6,7 +6,7 @@
 - Add support for Logitech SDK (G19, G13....)
 - More image formats
 
-## WIP Version
+## Work in Progress
 
 - Add window capture functionality
 
