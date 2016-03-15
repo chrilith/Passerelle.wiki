@@ -3,9 +3,12 @@
 - Add `getDeviceType()`
 - Add `getDeviceInstanceID()`
 - Add `getSerialNumber()`
-- Add window capture functionality
 - Add support for Logitech SDK (G19, G13....)
 - More image formats
+
+## WIP Version
+
+- Add window capture functionality
 
 ## Released
 
