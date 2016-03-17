@@ -10,7 +10,7 @@ If you are using a 32-bit version of the module on a 64-bit system, as with FSUI
 
 ## With the Lua Interpreter
 
-If you are using the [Lua for Windows](https://code.google.com/archive/p/luaforwindows/) distribution you can install the DLL in the `clibs` folder in the installation directory.
+If you are using the [Lua for Windows](https://github.com/rjpcomputing/luaforwindows/releases) distribution you can install the DLL in the `clibs` folder in the installation directory.
 
 With other version it should also be `clibs` at the same level as the `lua.exe`. To be sure, check the documentation of the related engine implementation.
 
