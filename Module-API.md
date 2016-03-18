@@ -148,15 +148,15 @@ Compatibility: `SFIP`, `X52P`
 passerelle.setImage(model, index, page, image, data)
 ```
 </a>
-Tries to display the `data` on the page identified by `page` on the `model` located at `index`. For now only the GD module is supported. Data is obtained for instance using `im:gd2Str(320, gd.GD2_FMT_RAW)` on a `gd.createTrueColor(320, 240)`.
+Tries to display the `data` on the page identified by `page` on the `model` located at `index`. For now only the GD module is supported. Data is obtained for instance using [`captureWindow()`](#API_captureWindow) or using gd2 with `im:gd2Str(320, gd.GD2_FMT_RAW)` on a `gd.createTrueColor(320, 240)`.
 
-|Parameter |Type         |Description                         |
-|----------|-------------|------------------------------------|
-|`model`   |char(4)      |model code                          |
-|`index`   |integer(1..n)|index of the device of type `model` |
-|`page`    |integer      |numerical value to identify the page|
-|`image`   |integer(1)   |index of the image (always 1)       |
-|`data`    |string       |lua string containing the image data|
+|Parameter |Type         |Description                                   |
+|----------|-------------|----------------------------------------------|
+|`model`   |char(4)      |model code                                    |
+|`index`   |integer(1..n)|index of the device of type `model`           |
+|`page`    |integer      |numerical value to identify the page          |
+|`image`   |integer(1)   |index of the image (always 1)                 |
+|`data`    |varying      |bitmap or lua string containing the image data|
 
 Compatibility: `SFIP`
 
@@ -235,7 +235,7 @@ Compatibility: `X52P`
 
 <a name="API_captureWindow">
 ```lua
-passerelle.captureWindow(class, name) -- >= v0.8
+passerelle.captureWindow(class, name, x, y, w, h) -- >= v0.8
 ```
 </a>
 Tries to capture the client area of the window whose class name and window name match the specified strings. Coordinates are in percent of the client area dimensions. This method use the same parameters as the Windows [`FindWindow()`](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633499.aspx) function. To find the class name and the window name you can use [WinLister](http://www.nirsoft.net/utils/winlister.html).
