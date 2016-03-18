@@ -24,7 +24,7 @@ I have changed methods name to start with a lower case to match most Lua librari
 - [`setString()`](#API_setString)
 - [`sleep()`](#API_sleep)
 
-### Bitmap Object
+### Bitmap
 
 - [`bitmap:getSize()`](#API_bitmapGetSize)
 - [`bitmap:gd2Str()`](#API_bitmapGd2Str)
