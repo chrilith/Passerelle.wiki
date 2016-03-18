@@ -5,6 +5,7 @@
 - Add `getSerialNumber()`
 - Add support for Logitech SDK (G19, G13....)
 - More image formats
+- Stretching options
 
 ## Work in Progress
 
