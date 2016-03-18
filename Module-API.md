@@ -251,6 +251,8 @@ Tries to capture the client area of the window whose class name and window name 
 
 Upon success, returns an [new object](#bitmap-object) representing the captured content.
 
+**WARNING**: if your are capturing a window in a loop, the memory usage will grow very fast because the created bitmap objects are not collected immediately by Lua. Refer to the [Lua documentation](http://www.lua.org/manual/5.1/manual.html#pdf-collectgarbage) in order to know how to track and force garbage collection when needed.
+
 ***
 <a name="API_getNumDevices">
 ```lua
