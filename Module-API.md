@@ -24,7 +24,7 @@ I have changed methods name to start with a lower case to match most Lua librari
 - [`setString()`](#API_setString)
 - [`sleep()`](#API_sleep)
 
-### Bitmap
+### Objects
 
 - [`bitmap:getSize()`](#API_bitmapGetSize)
 - [`bitmap:gd2Str()`](#API_bitmapGd2Str)
@@ -238,14 +238,18 @@ Compatibility: `X52P`
 passerelle.captureWindow(class, name); -- >= v0.8
 ```
 </a>
-Tries to capture the content of the window whose class name and window name match the specified strings. This method use the same parameters as the Windows [`FindWindow()`](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633499.aspx) function. To find the class name and the window name you can use [WinLister](http://www.nirsoft.net/utils/winlister.html).
+Tries to capture the client area of the window whose class name and window name match the specified strings. Coordinates are in percent of the client area dimensions. This method use the same parameters as the Windows [`FindWindow()`](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633499.aspx) function. To find the class name and the window name you can use [WinLister](http://www.nirsoft.net/utils/winlister.html).
 
-|Parameter|Type  |Description             |
-|---------|------|------------------------|
-|`class`  |string|class name of the window|
-|`name`   |string|window name             |
+|Parameter|Type          |Description                   |
+|---------|--------------|------------------------------|
+|`class`  |string        |class name of the window      |
+|`name`   |string        |window name                   |
+|`x`      |float(0..100) |x position of the capture in %|
+|`y`      |float(0..100) |y position of the capture in %|
+|`w`      |float(0..100) |width of the capture in %     |
+|`h`      |float(0..100) |height of the capture in %    |
 
-Upon success, returns an new object representing the captured content.
+Upon success, returns an [new object](#bitmap-object) representing the captured content.
 
 ***
 <a name="API_getNumDevices">
