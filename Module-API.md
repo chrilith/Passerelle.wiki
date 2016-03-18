@@ -5,6 +5,7 @@ Passerelle adds some functionalities to Lua. here is the full list of the availa
 I have changed methods name to start with a lower case to match most Lua libraries. If you still want to use the upper case version you should use the legacy version of the module.
 
 - [`addPage()`](#API_addPage)
+- [`captureWindow()`](#API_captureWindow)
 - [`getNumDevices()`](#API_getNumDevices)
 - [`getVersion()`](#API_getVersion)
 - [`listen()`](#API_listen)
@@ -227,6 +228,21 @@ Compatibility: `X52P`
 
 ## Utility Methods
 
+<a name="API_captureWindow">
+```lua
+passerelle.captureWindow(class, name);
+```
+</a>
+Tries to capture the content of the window whose class name and window name match the specified strings. This method use the same parameters as the Windows [`FindWindow()`](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633499.aspx) function. To find the class name and the window name you can use [WinLister](http://www.nirsoft.net/utils/winlister.html).
+
+|Parameter|Type  |Description             |
+|---------|------|------------------------|
+|`class`  |string|class name of the window|
+|`name`   |string|window name             |
+
+Upon success, returns an new object representing the captured content.
+
+***
 <a name="API_getNumDevices">
 ```lua
 passerelle.getNumDevices([model]);
