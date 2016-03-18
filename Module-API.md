@@ -47,7 +47,7 @@ These methods will be remove in future versions of the module.
 ## Saitek Related Methods
 <a name="API_addPage">
 ```lua
-passerelle.addPage(model, index, page, activate);
+passerelle.addPage(model, index, page, activate)
 ```
 </a>
 Adds a new page identified by `page` to the `model` located at `index` and activates it if requested.
@@ -64,7 +64,7 @@ Compatibility: `SFIP`, `X52P`
 ***
 <a name="API_registerPageCallback">
 ```lua
-passerelle.registerPageCallback(model, index, callback);
+passerelle.registerPageCallback(model, index, callback)
 ```
 </a>
 Adds a button state change notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
@@ -80,7 +80,7 @@ Compatibility: `SFIP`, `X52P`
 ***
 <a name="API_registerSoftButtonCallback">
 ```lua
-passerelle.registerSoftButtonCallback(model, index, callback);
+passerelle.registerSoftButtonCallback(model, index, callback)
 ```
 </a>
 Adds a button state change notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
@@ -96,7 +96,7 @@ Compatibility: `SFIP`, `X52P`
 ***
 <a name="API_registerSoftButtonDownCallback">
 ```lua
-passerelle.registerSoftButtonDownCallback(model, index, callback); -- >= v0.2
+passerelle.registerSoftButtonDownCallback(model, index, callback) -- >= v0.2
 ```
 </a>
 Adds a button pressed notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
@@ -112,7 +112,7 @@ Compatibility: `SFIP`, `X52P`
 ***
 <a name="API_registerSoftButtonUpCallback">
 ```lua
-passerelle.registerSoftButtonUpCallback(model, index, callback); -- >= v0.2
+passerelle.registerSoftButtonUpCallback(model, index, callback) -- >= v0.2
 ```
 </a>
 Adds a button released notification callback to the `model` located at `index`. Pass `nil` to remove the callback.
@@ -129,7 +129,7 @@ Compatibility: `SFIP`, `X52P`
 ***
 <a name="API_removePage">
 ```lua
-passerelle.removePage(model, index, page);
+passerelle.removePage(model, index, page)
 ```
 </a>
 Removes a previously added page identified by `page` from the `model` located at `index`.
@@ -145,7 +145,7 @@ Compatibility: `SFIP`, `X52P`
 ***
 <a name="API_setImage">
 ```lua
-passerelle.setImage(model, index, page, image, data);
+passerelle.setImage(model, index, page, image, data)
 ```
 </a>
 Tries to display the `data` on the page identified by `page` on the `model` located at `index`. For now only the GD module is supported. Data is obtained for instance using `im:gd2Str(320, gd.GD2_FMT_RAW)` on a `gd.createTrueColor(320, 240)`.
@@ -163,7 +163,7 @@ Compatibility: `SFIP`
 ***
 <a name="API_setImageFromFile">
 ```lua
-passerelle.setImageFromFile(model, index, page, image, path[, stretch]);
+passerelle.setImageFromFile(model, index, page, image, path[, stretch])
 ```
 </a>
 Tries to load the image (BMP or JPEG) located at `path` and display it on the page identified by `page` on the `model` located at `index`.
@@ -182,7 +182,7 @@ Compatibility: `SFIP`
 ***
 <a name="API_setLed">
 ```lua
-passerelle.setLed(model, index, page, led, state);
+passerelle.setLed(model, index, page, led, state)
 ```
 </a>
 Turns on or off a led at index `led` for the page identified by `page` on the `model` located at `index`.
@@ -200,7 +200,7 @@ Compatibility: `SFIP`, `X52P`
 ***
 <a name="API_setProfile">
 ```lua
-passerelle.setProfile(model, index, path); -- >= v0.2
+passerelle.setProfile(model, index, path) -- >= v0.2
 ```
 </a>
 Loads the profile located at `path` into the device. Pass `nil` to unload the profile.
@@ -216,7 +216,7 @@ Compatibility: `X52P`
 ***
 <a name="API_setString">
 ```lua
-passerelle.setString(model, index, page, line, str);
+passerelle.setString(model, index, page, line, str)
 ```
 </a>
 Tries to display the `str` at `line` on the page identified by `page` on the `model` located at `index`. The `X52P` can display up to 16 characters per line. If the text is longer, the line will scroll.
@@ -235,7 +235,7 @@ Compatibility: `X52P`
 
 <a name="API_captureWindow">
 ```lua
-passerelle.captureWindow(class, name); -- >= v0.8
+passerelle.captureWindow(class, name) -- >= v0.8
 ```
 </a>
 Tries to capture the client area of the window whose class name and window name match the specified strings. Coordinates are in percent of the client area dimensions. This method use the same parameters as the Windows [`FindWindow()`](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633499.aspx) function. To find the class name and the window name you can use [WinLister](http://www.nirsoft.net/utils/winlister.html).
@@ -254,7 +254,7 @@ Upon success, returns an [new object](#bitmap-object) representing the captured 
 ***
 <a name="API_getNumDevices">
 ```lua
-passerelle.getNumDevices([model]);
+passerelle.getNumDevices([model])
 ```
 </a>
 Retreives the number of available devices of type `model` or all available devices if `model` is not specified.
@@ -266,7 +266,7 @@ Retreives the number of available devices of type `model` or all available devic
 ***
 <a name="API_getVersion">
 ```lua
-passerelle.getVersion(); -- >= v0.5
+passerelle.getVersion() -- >= v0.5
 ```
 </a>
 Returns the current module version as a multiple result set. The table has the following structure.
@@ -284,7 +284,7 @@ You can also use the new `_NAME`, `_VERSION` and `_COPYRIGHT` constants, added i
 ***
 <a name="API_listen">
 ```lua
-passerelle.listen();
+passerelle.listen()
 ```
 </a>
 Convenience function to help testing the API in the Lua development environment. It will suspend the script execution so that callbacks can be evaluated easily.
@@ -292,7 +292,7 @@ Convenience function to help testing the API in the Lua development environment.
 ***
 <a name="API_poll">
 ```lua
-passerelle.poll(); -- >= 0.7
+passerelle.poll() -- >= 0.7
 ```
 </a>
 Executes the waiting callbacks if any.
@@ -301,7 +301,7 @@ Executes the waiting callbacks if any.
 ***
 <a name="API_registerDeviceChangeCallback">
 ```lua
-passerelle.registerDeviceChangeCallback(callback); -- >= v0.2
+passerelle.registerDeviceChangeCallback(callback) -- >= v0.2
 ```
 </a>
 Adds a device change notification callback. Pass `nil` to remove the callback.
@@ -314,7 +314,7 @@ Adds a device change notification callback. Pass `nil` to remove the callback.
 ***
 <a name="API_setMode">
 ```lua
-passerelle.setMode(mode); -- >= v0.7
+passerelle.setMode(mode) -- >= v0.7
 ```
 </a>
 Sets the callback mode. You can choose between `CBM_DIRECT`, which is the legacy and default mode, `CBM_EVENT` for event-based polling and `CBM_FSUIPC` to work with FSUIPC (32-bit version only).
@@ -328,7 +328,7 @@ Using FSUIPC, the offset address is `0x736D`. When you receive an event for this
 ***
 <a name="API_sleep">
 ```lua
-passerelle.sleep(time); -- >= 0.7
+passerelle.sleep(time) -- >= 0.7
 ```
 </a>
 Convenience function to pause the execution for `time` milliseconds and reduce CPU usage. Useful when working with event-based callbacks.
@@ -341,7 +341,7 @@ Convenience function to pause the execution for `time` milliseconds and reduce C
 
 <a name="API_Initialize">
 ```lua
-passerelle.Initialize(); -- obsolete >= v0.5
+passerelle.Initialize() -- obsolete >= v0.5
 ```
 </a>
 Previously, initializes the Saitek API.
@@ -350,7 +350,7 @@ Now does nothing. Kept for compatibility purpose only.
 ***
 <a name="API_Release">
 ```lua
-passerelle.Release(); -- obsolete >= v0.5
+passerelle.Release() -- obsolete >= v0.5
 ```
 </a>
 Previously, frees resources allocated for the Saitek API.
@@ -370,7 +370,7 @@ local bitmap = passerelle.captureWindow("TaskManagerWindow", nil, 0, 0, 100, 100
 ***
 <a name="API_bitmapGetSize">
 ```lua
-bitmap:getSize(); -- >= v0.8
+bitmap:getSize() -- >= v0.8
 ```
 </a>
 Returns the width and height of the bitmap as a multiple result set.
@@ -383,7 +383,7 @@ Returns the width and height of the bitmap as a multiple result set.
 ***
 <a name="API_bitmapGd2Str">
 ```lua
-bitmap:gd2Str(); -- >= v0.8
+bitmap:gd2Str() -- >= v0.8
 ```
 </a>
 Returns an image in the [gd2 format](http://www.promixis.com/lua/luagd/) as a Lua string using the `GD2_FMT_RAW` format.
