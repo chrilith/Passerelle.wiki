@@ -6,6 +6,7 @@
 - Add support for Logitech SDK (G19, G13....)
 - More image formats
 - Stretching options
+- Remove deps on DirectX SDK 2010
 
 ## Work in Progress
 
