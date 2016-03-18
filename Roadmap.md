@@ -14,6 +14,7 @@
 - Added internal bitmap for capture that can be exported to gd2
 - Changed setImage() so that an internal bitmap can also be used as image data
 - Better stretching function
+- setImage() can now get bigger image and will be resized to 320x240
 
 ## Released
 
