@@ -24,6 +24,11 @@ I have changed methods name to start with a lower case to match most Lua librari
 - [`setString()`](#API_setString)
 - [`sleep()`](#API_sleep)
 
+### Bitmap Object
+
+- [`bitmap:getSize()`](#API_bitmapGetSize)
+- [`bitmap:gd2Str()`](#API_bitmapGd2Str)
+
 ### Constants
 
 #### Version Information
@@ -230,7 +235,7 @@ Compatibility: `X52P`
 
 <a name="API_captureWindow">
 ```lua
-passerelle.captureWindow(class, name);
+passerelle.captureWindow(class, name); -- >= v0.8
 ```
 </a>
 Tries to capture the content of the window whose class name and window name match the specified strings. This method use the same parameters as the Windows [`FindWindow()`](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633499.aspx) function. To find the class name and the window name you can use [WinLister](http://www.nirsoft.net/utils/winlister.html).
@@ -348,3 +353,37 @@ Previously, frees resources allocated for the Saitek API.
 Now does nothing. Kept for compatibility purpose only.
 
 ← [Back to Contents](../wiki#developing-a-lua-script)
+
+## Bitmap Object
+
+The bitmap object is internally used to handle window capture and can be exported to be used in a GD2 context.
+
+```lua
+-- Capture the task manager window
+local bitmap = passerelle.captureWindow("TaskManagerWindow", nil, 0, 0, 100, 100);
+````
+
+***
+<a name="API_bitmapGetSize">
+```lua
+bitmap:getSize(); -- >= v0.8
+```
+</a>
+Returns the width and height of the bitmap as a multiple result set.
+
+|Return   |Type   |Description         |
+|---------|-------|--------------------|
+|R1       |integer|width of the bitmap |
+|R2       |integer|height of the bitmap|
+
+***
+<a name="API_bitmapGd2Str">
+```lua
+bitmap:gd2Str(); -- >= v0.8
+```
+</a>
+Returns an image in the [gd2 format](http://www.promixis.com/lua/luagd/) as a Lua string using the `GD2_FMT_RAW` format.
+
+|Return   |Type   |Description             |
+|---------|-------|------------------------|
+|R1       |string |image data in gd2 format|
