@@ -8,7 +8,10 @@
 
 ## Work in Progress
 
-- Add window capture functionality
+- Added window capture functionality
+- Added internal bitmap for capture that can be exported to gd2
+- Changed setImage() so that an internal bitmap can also be used as image data
+- Better stretching function
 
 ## Released
 
