@@ -7,6 +7,8 @@
 - More image formats
 - Stretching options
 - Remove deps on DirectX SDK 2010
+- way to restart DO service
+- way to debug log DO service
 
 ## Work in Progress
 
