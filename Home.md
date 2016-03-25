@@ -45,6 +45,8 @@ Lua is a very easy language to learn. If you want to create your own module and 
 - [Module API](Module-API)
  - [Saitek Related Methods](Module-API#saitek-related-methods)
  - [Utility Methods](Module-API#utility-methods)
+ - [Window Object](Module-API#window-object)
+ - [Bitmap Object](Module-API#bitmap-object)
  - [Obsolete Methods](Module-API#obsolete-methods)
  - [Using Callbacks](Using-Callbacks)
 
