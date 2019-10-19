@@ -11,13 +11,13 @@ Here is a list of currently tested drivers:
 | FIP v8.0.132.0    | Logitech|  No    |  Yes   |
 | FIP v8.0.134.0    | Logitech|  No    |  Yes   |
 
-## How to Workaround this limitation
+## How to Workaround this Limitation
 
 Well, the fact is that a 32-bit driver refuses to be installed on a 64-bit system which means that you cannot enjoy the benefits of this great module for Lua if you host application is a 32-bit application.
 
 But there is a solution in order to support both versions on your x64 Windows!
 
-### Installing x86 and x64 versions side by side
+### Installing x86 and x64 Versions Side by Side
 
 It fairly simple to use the latest version of your favorite driver to support 32-bit and 64-bit host applications. First get the two versions of the driver i.e. x86 and x64 versions. These executable files are self-extracting installers and thus you can easily unpack them with a software like [7-Zip](https://www.7-zip.org).
 
