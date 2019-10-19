@@ -6,7 +6,7 @@ This module requires the 32-bit and/or 64-bit version of the [Microsoft VC2015 R
 
 #### Warning
 
-If you are using a 32-bit version of the module on a 64-bit system, as with FSUIPC for instance, the latest Saitek driver (v7.0.47.1) will not work properly resulting in no device detected or no value returned by the API methods and thus a failing Lua script. You will need version 7.0.39.0 or lower in order to use it as expected. You can find some of these drivers directly on the [Saitek FTP](ftp://ftp.saitek.com/pub/software/full) site.
+If you are using a 32-bit version of the module on a 64-bit system, as with FSUIPC for instance, the [latest Saitek driver](Drivers-Compatibility) will not work properly resulting in no device detected or no value returned by the API methods and thus a failing Lua script. You will need version 7.0.39.0 or lower in order to use it as expected.
 
 ## With the Lua Interpreter
 
