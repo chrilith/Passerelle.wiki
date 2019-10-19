@@ -5,7 +5,7 @@ Passerelle adds some functionalities to Lua. here is the full list of the availa
 I have changed methods name to start with a lower case to match most Lua libraries. If you still want to use the upper case version you should use the legacy version of the module.
 
 - [`addPage()`](#API_addPage)
-- [`captureWindow()`](#API_captureWindow)
+- [`findWindow()`](#API_findWindow)
 - [`getNumDevices()`](#API_getNumDevices)
 - [`getVersion()`](#API_getVersion)
 - [`listen()`](#API_listen)
@@ -29,11 +29,15 @@ I have changed methods name to start with a lower case to match most Lua librari
 Window
 
 - [`win:capture()`](#API_winCapture)
+- [`win:getSize()`](#API_winGetSize)
+- [`win:isMaximized()`](#API_winIsMaximized)
+- [`win:isMinimized()`](#API_winIsMinimized)
+- [`win:isValid()`](#API_winIsValid)
+- [`win:maximize()`](#API_winMaximize)
 - [`win:minimize()`](#API_winMinimize)
-- [`win:minimized()`](#API_winMinimized)
-- [`win:position()`](#API_winPosition)
 - [`win:restore()`](#API_winRestore)
-- [`win:size()`](#API_winSize)
+- [`win:setPosition()`](#API_winSetPosition)
+- [`win:setSize()`](#API_winSetSize)
 
 Bitmap
 
@@ -233,9 +237,9 @@ Compatibility: `X52P`
 
 ## Utility Methods
 
-<a name="API_captureWindow"></a>
+<a name="API_findWindow"></a>
 ```lua
-passerelle.captureWindow(class, name, x, y, w, h) -- >= v0.8
+passerelle.findWindow(class, name) -- >= v0.8
 ```
 Tries to capture the client area of the window whose class name and window name match the specified strings. Coordinates are in percent of the client area dimensions. This method use the same parameters as the Windows [`FindWindow()`](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633499.aspx) function. To find the class name and the window name you can use [WinLister](http://www.nirsoft.net/utils/winlister.html).
 
@@ -243,12 +247,8 @@ Tries to capture the client area of the window whose class name and window name 
 |---------|--------------|------------------------------|
 |`class`  |string        |class name of the window      |
 |`name`   |string        |window name                   |
-|`x`      |float(0..100) |x position of the capture in %|
-|`y`      |float(0..100) |y position of the capture in %|
-|`w`      |float(0..100) |width of the capture in %     |
-|`h`      |float(0..100) |height of the capture in %    |
 
-Upon success, returns an [new object](#bitmap-object) representing the captured content.
+Upon success, returns an [new object](#window-object) representing the window.
 
 **WARNING**: if your are capturing a window in a loop, the memory usage will grow very fast because the created bitmap objects are not collected immediately by Lua. Refer to the [Lua documentation](http://www.lua.org/manual/5.1/manual.html#pdf-collectgarbage) in order to know how to track and force garbage collection when needed.
 
@@ -350,13 +350,40 @@ Now does nothing. Kept for compatibility purpose only.
 
 ← [Back to Contents](../wiki#developing-a-lua-script)
 
+<a name="window-object"></a>
+## Window Object
+
+The window object exposes loads of methods to control almost any opened window.
+
+```lua
+-- Find the task manager window
+local win = passerelle.findWindow("TaskManagerWindow", nil);
+````
+
+***
+<a name="API_winCapture"></a>
+```lua
+win:capture() -- >= v0.8
+```
+Tries to capture the client area of the related window. Coordinates are in percent of the client area dimensions
+
+|Parameter|Type         |Description                   |
+|---------|-------------|------------------------------|
+|`x`      |float(0..100) |x position of the capture in %|
+|`y`      |float(0..100) |y position of the capture in %|
+|`w`      |float(0..100) |width of the capture in %     |
+|`h`      |float(0..100) |height of the capture in %    |
+
+Upon success, returns an [new object](#bitmap-object) representing the window.
+
+<a name="bitmap-object"></a>
 ## Bitmap Object
 
 The bitmap object is internally used to handle window capture and can be exported to be used in a GD2 context.
 
 ```lua
 -- Capture the task manager window
-local bitmap = passerelle.captureWindow("TaskManagerWindow", nil, 0, 0, 100, 100);
+local bitmap = win.capture(0, 0, 100, 100);
 ````
 
 ***
