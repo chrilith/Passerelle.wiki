@@ -4,7 +4,7 @@ You must use the legacy version of de DLL. This version will give you access to 
 
 #### The module doesn't seem to work with my Saitek hardware?
 
-There is a [known problem](Installing-the-Module#warning) with the latest Saitek drivers and their DirectOuput service. This problem occur only on 64-bit systems when using the 32-bit version of the module. To fix this problem, you must install a driver v7.0.39.0 or lower.
+There is a [known problem](Installing-the-Module#warning) with the latest Saitek drivers and their DirectOuput service. This problem occur only on 64-bit systems when using the 32-bit version of the module. To fix this problem, you must install a driver v7.0.39.0 or lower. You can also check the [possible workaround](Drivers-Compatibility#how-to-workaround-this-limitation).
 
 #### How can I fix the "module cannot be find" error loading a module from Lua?
 
