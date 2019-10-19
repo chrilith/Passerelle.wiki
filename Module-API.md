@@ -376,6 +376,60 @@ Tries to capture the client area of the related window. Coordinates are in perce
 
 Upon success, returns an [new object](#bitmap-object) representing the window.
 
+***
+<a name="API_winGetSize"></a>
+```lua
+win:getSize() -- >= v0.8
+```
+Returns the width and height of the window as a multiple result set.
+
+|Return   |Type   |Description         |
+|---------|-------|--------------------|
+|R1       |integer|width of the window |
+|R2       |integer|height of the window|
+
+***
+<a name="API_winIsMaximized"></a>
+```lua
+win:isMaximized() -- >= v0.8
+```
+Returns whether the window is maximized.
+
+***
+<a name="API_winIsMinimized"></a>
+```lua
+win:isMinimized() -- >= v0.8
+```
+Returns whether the window is minimized.
+
+***
+<a name="API_winIsValid"></a>
+```lua
+win:isValid() -- >= v0.8
+```
+Returns whether the window is a valid object.
+
+***
+<a name="API_winMaximize"></a>
+```lua
+win:maximize() -- >= v0.8
+```
+Maximizes the window if possible.
+
+***
+<a name="API_winMinimize"></a>
+```lua
+win:minimize() -- >= v0.8
+```
+Minimizes the window if possible.
+
+***
+<a name="API_winRestore"></a>
+```lua
+win:restore() -- >= v0.8
+```
+Restores the window to its previous state if possible.
+
 <a name="bitmap-object"></a>
 ## Bitmap Object
 
