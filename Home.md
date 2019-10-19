@@ -77,5 +77,6 @@ As with any Open Source project, you can contribute to this one. Do not hesitate
 ### Help!
 
 - [Known Issues](Known-Issues)
+- [Drivers Compatibility](Drivers-Compatibility)
 - [Reporting an Issue](https://github.com/chrilith/Passerelle/issues)
 - [FAQ](FAQ)
