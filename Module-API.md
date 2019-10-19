@@ -367,8 +367,8 @@ win:capture() -- >= v0.8
 ```
 Tries to capture the client area of the related window. Coordinates are in percent of the client area dimensions
 
-|Parameter|Type         |Description                   |
-|---------|-------------|------------------------------|
+|Parameter|Type         |Description                    |
+|---------|-------------|-------------------------------|
 |`x`      |float(0..100) |x position of the capture in %|
 |`y`      |float(0..100) |y position of the capture in %|
 |`w`      |float(0..100) |width of the capture in %     |
@@ -429,6 +429,33 @@ Minimizes the window if possible.
 win:restore() -- >= v0.8
 ```
 Restores the window to its previous state if possible.
+
+***
+<a name="API_winSetPosition"></a>
+```lua
+win:setPosition(x, y) -- >= v0.8
+```
+Sets the window position if possible.
+
+|Parameter|Type        |Description                      |
+|---------|------------|---------------------------------|
+|`x`      |integer     |horizontal position of the window|
+|`y`      |integer     |vertical position of the window  |
+
+
+***
+<a name="API_winSetSize"></a>
+```lua
+win:setSize(width, height) -- >= v0.8
+```
+Sets the client area size of the window if possible.
+
+|Parameter|Type        |Description                              |
+|---------|------------|-----------------------------------------|
+|`width`  |integer     |width position of the window client area |
+|`height` |integer     |height position of the window client area|
+
+If the window menu is very long, it may be displayed on multiple lines when reducing the size of the window. You may have to call this function twice to properly size the window in height.
 
 <a name="bitmap-object"></a>
 ## Bitmap Object
