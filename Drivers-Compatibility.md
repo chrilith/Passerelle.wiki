@@ -1,4 +1,4 @@
-If you are running a 64-bit version of Windows, there are some known compatibility issues depending on the driver you are using. Newer versions of the 64-bit driver will not install the required 32-bit dependencies and you will not be able to use this module the host application runs a 32-bit version of Lua.
+If you are running a 64-bit version of Windows, there are some known compatibility issues depending on the driver you are using. After version 7.0.39.0 of the 64-bit driver, Saitek removed support for x86. The installer will not provide the required 32-bit dependencies and you will not be able to use the Saitek module for Lua if the host application runs a 32-bit version of Lua.
 
 Here is a list of currently tested drivers:
 
