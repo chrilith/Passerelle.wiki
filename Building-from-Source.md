@@ -38,4 +38,10 @@ You can download those 2 libraires from the [LuaBinaries Project](https://source
 
 Passerelle is using some helpful files from the Saitek SDK installed with the FIP/X52Pro Saitek driver. You can easily import these files executing the provided `Utils\ImportSaitek.bat` batch file. You should edit this file to specify the proper location of the driver installation folder changing the `SAITEK` variable. By default it is set to `C:\Program Files\Saitek\DirectOutput\SDK`.
 
+## Installing the FSUIPC SDK Files
+
+If you are build for x86, you'll also need the FSUIPC SDK that you can download form the [official website](http://home2.btconnect.com/petedowson/). Unpack the `UIPC_SDK_C.zip` in the `Libs\FSUIPC` folder.
+
+If you want to disable FSUIPC support you can remove the `WITH_FSUIPC` define from the Passerelle `Config.h` file.
+
 ← [Back to Contents](../wiki#contributing-to-the-project)
