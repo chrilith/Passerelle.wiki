@@ -383,10 +383,10 @@ win:getSize() -- >= v0.8
 ```
 Returns the width and height of the window client area as a multiple result set.
 
-|Return   |Type   |Description         |
-|---------|-------|--------------------|
-|R1       |integer|width of the window |
-|R2       |integer|height of the window|
+|Return   |Type   |Description                     |
+|---------|-------|--------------------------------|
+|R1       |integer|width of the window client area |
+|R2       |integer|height of the window client area|
 
 ***
 <a name="API_winIsMaximized"></a>
