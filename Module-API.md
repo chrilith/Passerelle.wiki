@@ -381,7 +381,7 @@ Upon success, returns an [new object](#bitmap-object) representing the window.
 ```lua
 win:getSize() -- >= v0.8
 ```
-Returns the width and height of the window as a multiple result set.
+Returns the width and height of the window client area as a multiple result set.
 
 |Return   |Type   |Description         |
 |---------|-------|--------------------|
