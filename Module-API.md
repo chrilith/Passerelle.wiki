@@ -363,7 +363,7 @@ local win = passerelle.findWindow("TaskManagerWindow", nil);
 ***
 <a name="API_winCapture"></a>
 ```lua
-win:capture() -- >= v0.8
+win:capture(x, y, w, h) -- >= v0.8
 ```
 Tries to capture the client area of the related window. Coordinates are in percent of the client area dimensions
 
