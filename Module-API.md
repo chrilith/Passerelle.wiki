@@ -156,7 +156,7 @@ Compatibility: `SFIP`, `X52P`
 ```lua
 passerelle.setImage(model, index, page, image, data)
 ```
-Tries to display the `data` on the page identified by `page` on the `model` located at `index`. For now only the GD module is supported. Data is obtained for instance using [`captureWindow()`](#API_captureWindow) or using gd2 with `im:gd2Str(320, gd.GD2_FMT_RAW)` on a `gd.createTrueColor(320, 240)`.
+Tries to display the `data` on the page identified by `page` on the `model` located at `index`. For now only the GD module is supported. Data is obtained for instance using [`win:capture()`](#API_winCapture) or using gd2 with `im:gd2Str(320, gd.GD2_FMT_RAW)` on a `gd.createTrueColor(320, 240)`.
 
 |Parameter |Type         |Description                                   |
 |----------|-------------|----------------------------------------------|
