@@ -1,6 +1,6 @@
 #### The window capture feature doesn't seem to work?
 
-This problem seems to be related to the new Windows 10 mode using the fullscreen optimization feature. According to the [DirectX Developer Blog](https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/) "_Fullscreen Exclusive mode gives your game complete ownership of the display and allocation of resources of your graphics card. In windowed game mode, the game is deployed in a bordered window which allows other applications and windows to continue running in the background._"
+This problem seems to be related to the new Windows 10 mode using the fullscreen optimization feature. According to the [DirectX Developer Blog](https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/) "_Fullscreen Exclusive mode gives your game complete ownership of the display and allocation of resources of your graphics card. In windowed game mode, the game is deployed in a bordered window which allows other applications and windows to continue running in the background_".
 
 You should be able to disable it in your game with the following procedure:
 - Right click on the executable to configure
