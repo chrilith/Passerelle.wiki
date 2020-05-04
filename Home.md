@@ -1,6 +1,6 @@
-Passerelle, formerly known as "Saitek Flight Panels for Lua", is a Lua module to control your gaming devices. This module has been design to allow the Saitek [Flight Instrument Panel](http://www.saitek.com/uk/prod/fip.html) (FIP) device and [X52 Pro](http://www.saitek.com/uk/prod/x52pro.html) flight stick to be controlled from Lua.
+Passerelle, formerly known as "Saitek Flight Panels for Lua", is a Lua module to control your gaming devices. This module has been design to allow the Saitek/Logitech [Flight Instrument Panel](https://www.logitechg.com/en-gb/products/flight/flight-simulator-instrument-panel.945-000008.html) (FIP) device and [X52 Pro](https://www.logitechg.com/en-gb/products/space/x52-pro-space-flight-simulator-controller.945-000003.html) flight stick to be controlled from Lua.
 
-Back in 2011, the motivation was to allow Flight Simulator 2004 users to use the FIP with the simulator using Pete Dowson's [FSUIPC](http://www.schiratti.com/dowson.html) and its Lua scripting capabilities. This module can now be used in a wide range of games and flight simulators integrating a Lua scripting engine.
+Back in 2011, the motivation was to allow Flight Simulator 2004 users to use the FIP with the simulator using Pete Dowson's [FSUIPC](http://www.fsuipc.com) and its Lua scripting capabilities. This module can now be used in a wide range of games and flight simulators integrating a Lua scripting engine.
 
 #### Latest version
 
@@ -10,17 +10,17 @@ The latest version is available in the [releases page](https://github.com/chrili
 
 This module is based on Lua 5.1.4 and has been widely tested with:
 
-- Official [Lua](http://www.lua.org) distribution
-- Eagle Dynamics [DCS series](http://www.digitalcombatsimulator.com/en/index.php)
+- Official [Lua](https://www.lua.org) distribution
+- Eagle Dynamics [DCS World](https://www.digitalcombatsimulator.com/en/index.php)
 
 With the latest version, it should work well using FSUIPC with:
 
 - Microsoft Flight Simulator 2004
 - Microsoft Flight Simulator X
-- Microsoft [Flight Simulator X Steam Edition](http://store.steampowered.com/app/314160/)
-- Lockheed Martin's [Prepa3D](http://www.prepar3d.com)
+- Microsoft [Flight Simulator X Steam Edition](https://store.steampowered.com/app/314160/)
+- Lockheed Martin's [Prepa3D](https://www.prepar3d.com)
 
-Any game implementing a Lua engine like Blizzard's [World of Warcraft](http://eu.battle.net/wow/en/)
+Any game implementing a Lua engine like Blizzard's [World of Warcraft](https://eu.battle.net/wow/en/)
 should work too.
 
 ## Contents
