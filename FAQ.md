@@ -9,7 +9,7 @@ You should be able to disable it in your game with the following procedure:
 - Check "Disable fullscreen optimizations"
 - Then "Apply"
 
-#### How to make the new DLL work with my old Lua code?
+#### How to make the new DLL work with my old Lua code using this module?
 
 You must use the legacy version of de DLL. This version will give you access to both new and old method names.
 
