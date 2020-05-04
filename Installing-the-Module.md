@@ -16,7 +16,7 @@ With other version it should also be `clibs` at the same level as the `lua.exe`.
 
 ## With Flight Simulator
 
-[FSUIPC](http://www.schiratti.com/dowson.html) is required in order to use this module with Flight Simulator 2004 or X. It is installed in the `Modules` folder of Flight Simulator. Copy the content of the Passerelle folder (32-bit version) in it. If you want to use GD you should also copy the content of the GD folder. The directory structure should look like this:
+[FSUIPC](http://www.fsuipc.com) is required in order to use this module with Flight Simulator 2004 or X. It is installed in the `Modules` folder of Flight Simulator. Copy the content of the Passerelle folder (32-bit version) in it. If you want to use GD you should also copy the content of the GD folder. The directory structure should look like this:
 
 ```
 FS Installation Path
@@ -51,10 +51,10 @@ To use the window capture feature with recent versions of Windows 10, you must c
 
 ## With X-Pane
 
-This module hasn't been tested. But there is a module for X-Plane, called [FlyWithLua](http://forums.x-plane.org/index.php?app=downloads&showfile=17468), that adds Lua support to the simulator.
+This module hasn't been tested. But there is a module for X-Plane, called [FlyWithLua](https://forums.x-plane.org/index.php?/files/file/17468-flywithlua-for-xp9-and-xp10/), that adds Lua support to the simulator.
 
 ## With World of Warcraft
 
-This module hasn't been tested. But there is Lua engine built-in. You can check the related documentation on http://wowwiki.wikia.com/wiki/Lua.
+This module hasn't been tested. But there is Lua engine built-in. You can check the related documentation on https://wowwiki.fandom.com/wiki/Lua.
 
 ← [Back to Contents](../wiki#installing-the-module)
