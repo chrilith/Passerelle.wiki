@@ -47,7 +47,7 @@ This is basically the same procedure as with Flight Simulator. Just read the rel
 
 Eagle Dynamics provides a way to interact with their software using the LUA scripting language. Export files are available to get live data from the simulators.
 
-To use the window capture feature with recent versions of Windows 10, you must configure DCS in order [to allow fullscreen capture](../Wiki/FAQ).
+To use the window capture feature with recent versions of Windows 10, you must configure DCS in order [to allow fullscreen capture](../wiki/FAQ).
 
 ## With X-Pane
 
